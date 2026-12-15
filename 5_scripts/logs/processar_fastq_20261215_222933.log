@@ -1,0 +1,13 @@
+2026-12-15 22:29:33 [INFO] ===== START: processar_fastq.sh =====
+2026-12-15 22:29:33 [INFO] Project: /home/fc59550/Project_ibbc_David | Steps: organelle | Threads: 4 | Force: 0 | Tag: none
+2026-12-15 22:29:33 [INFO] Suffixes: R1=1.trimP.fastq.gz R2=2.trimP.fastq.gz
+2026-12-15 22:29:33 [INFO] fastp: quality=20 min_length=50
+2026-12-15 22:29:33 [INFO] GetOrganelle: type=embplant_pt rounds=15 kmers=21,45,65,85,105
+2026-12-15 22:29:33 [INFO] GetOrganelle: GetOrganelle v1.7.7.1
+2026-12-15 22:29:33 [INFO] Samples to process: 1
+2026-12-15 22:29:33 [INFO] ----- Sample: 0_mM_NOD_plus_ -----
+2026-12-15 22:29:33 [RUN ] 0_mM_NOD_plus_ - organelle started
+2026-12-15 22:34:20 [OK  ] 0_mM_NOD_plus_ - organelle finished
+2026-12-15 22:34:20 [INFO] ===== SUMMARY =====
+2026-12-15 22:34:20 [INFO] Samples: 1 | Steps OK: 1 | Skipped: 0 | Failures: 0
+2026-12-15 22:34:20 [INFO] All done. Log: /home/fc59550/Project_ibbc_David/5_scripts/logs/processar_fastq_20261215_222933.log

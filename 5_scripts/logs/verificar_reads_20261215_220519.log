@@ -1,0 +1,4 @@
+2026-12-15 22:05:19 [INFO] ===== START: verificar_reads.sh =====
+2026-12-15 22:05:19 [INFO] Project: /home/fc59550/Project_ibbc_David | Count reads: 1
+2026-12-15 22:05:19 [ERROR] Choose a source folder outside this project: /home/fc59550/Project_ibbc_David
+2026-12-15 22:05:19 [ERROR] Collection failed. Stopping before verification.

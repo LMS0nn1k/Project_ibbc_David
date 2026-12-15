@@ -1,0 +1,14 @@
+2026-12-15 21:53:18 [INFO] ===== START: processar_fastq.sh =====
+2026-12-15 21:53:18 [INFO] Project: /home/fc59550/Project_ibbc_David | Steps: organelle | Threads: 4 | Force: 0 | Tag: none
+2026-12-15 21:53:18 [INFO] Suffixes: R1=_R1.fastq.gz R2=_R2.fastq.gz
+2026-12-15 21:53:18 [INFO] fastp: quality=20 min_length=50
+2026-12-15 21:53:18 [INFO] GetOrganelle: type=embplant_pt rounds=15 kmers=21,45,65,85,105
+2026-12-15 21:53:19 [INFO] GetOrganelle: GetOrganelle v1.7.7.1
+2026-12-15 21:53:19 [INFO] Samples to process: 1
+2026-12-15 21:53:19 [INFO] ----- Sample: 0_mM_NOD_plus_ -----
+2026-12-15 21:53:19 [FAIL] 0_mM_NOD_plus_ - R1/R2 file(s) missing in /home/fc59550/Project_ibbc_David/1_raw_data
+2026-12-15 21:53:19 [INFO] ===== SUMMARY =====
+2026-12-15 21:53:19 [INFO] Samples: 1 | Steps OK: 0 | Skipped: 0 | Failures: 1
+2026-12-15 21:53:19 [WARN] Failed (sample:step): 0_mM_NOD_plus_:missing_files
+2026-12-15 21:53:19 [WARN] List of failed samples saved in /home/fc59550/Project_ibbc_David/5_scripts/logs/failed_samples_20261215_215319.txt
+2026-12-15 21:53:19 [WARN] Re-run them with:  script2.sh -s /home/fc59550/Project_ibbc_David/5_scripts/logs/failed_samples_20261215_215319.txt -f

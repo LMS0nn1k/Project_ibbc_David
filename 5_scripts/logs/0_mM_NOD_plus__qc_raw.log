@@ -1,0 +1,50 @@
+usage: fastqc [-h] [-v] [--outdir OUTDIR] [-c CONTAMINANTS] [-a ADAPTERS]
+              [-l LIMITS] [-d DIR] [--min_length MIN_LENGTH]
+              [--max_length MAX_LENGTH] [--dup_length DUP_LENGTH]
+              [--memory MEMORY] [-t THREADS] [-q] [--fast5 FAST5] [--phred64]
+              [-j JAVA] [--nogroup] [--png] [--extract] [--delete] [-f FORMAT]
+              [--debug]
+              [files ...]
+fastqc: error: unrecognized arguments: -o
+Started analysis of 0_mM_NOD_plus_1.trimP.fastq.gz
+Approx 5% complete for 0_mM_NOD_plus_1.trimP.fastq.gz
+Approx 10% complete for 0_mM_NOD_plus_1.trimP.fastq.gz
+Approx 15% complete for 0_mM_NOD_plus_1.trimP.fastq.gz
+Approx 20% complete for 0_mM_NOD_plus_1.trimP.fastq.gz
+Approx 25% complete for 0_mM_NOD_plus_1.trimP.fastq.gz
+Approx 30% complete for 0_mM_NOD_plus_1.trimP.fastq.gz
+Approx 35% complete for 0_mM_NOD_plus_1.trimP.fastq.gz
+Approx 40% complete for 0_mM_NOD_plus_1.trimP.fastq.gz
+Approx 45% complete for 0_mM_NOD_plus_1.trimP.fastq.gz
+Approx 50% complete for 0_mM_NOD_plus_1.trimP.fastq.gz
+Approx 55% complete for 0_mM_NOD_plus_1.trimP.fastq.gz
+Approx 60% complete for 0_mM_NOD_plus_1.trimP.fastq.gz
+Approx 65% complete for 0_mM_NOD_plus_1.trimP.fastq.gz
+Approx 70% complete for 0_mM_NOD_plus_1.trimP.fastq.gz
+Approx 75% complete for 0_mM_NOD_plus_1.trimP.fastq.gz
+Approx 80% complete for 0_mM_NOD_plus_1.trimP.fastq.gz
+Approx 85% complete for 0_mM_NOD_plus_1.trimP.fastq.gz
+Approx 90% complete for 0_mM_NOD_plus_1.trimP.fastq.gz
+Approx 95% complete for 0_mM_NOD_plus_1.trimP.fastq.gz
+Analysis complete for 0_mM_NOD_plus_1.trimP.fastq.gz
+Started analysis of 0_mM_NOD_plus_2.trimP.fastq.gz
+Approx 5% complete for 0_mM_NOD_plus_2.trimP.fastq.gz
+Approx 10% complete for 0_mM_NOD_plus_2.trimP.fastq.gz
+Approx 15% complete for 0_mM_NOD_plus_2.trimP.fastq.gz
+Approx 20% complete for 0_mM_NOD_plus_2.trimP.fastq.gz
+Approx 25% complete for 0_mM_NOD_plus_2.trimP.fastq.gz
+Approx 30% complete for 0_mM_NOD_plus_2.trimP.fastq.gz
+Approx 35% complete for 0_mM_NOD_plus_2.trimP.fastq.gz
+Approx 40% complete for 0_mM_NOD_plus_2.trimP.fastq.gz
+Approx 45% complete for 0_mM_NOD_plus_2.trimP.fastq.gz
+Approx 50% complete for 0_mM_NOD_plus_2.trimP.fastq.gz
+Approx 55% complete for 0_mM_NOD_plus_2.trimP.fastq.gz
+Approx 60% complete for 0_mM_NOD_plus_2.trimP.fastq.gz
+Approx 65% complete for 0_mM_NOD_plus_2.trimP.fastq.gz
+Approx 70% complete for 0_mM_NOD_plus_2.trimP.fastq.gz
+Approx 75% complete for 0_mM_NOD_plus_2.trimP.fastq.gz
+Approx 80% complete for 0_mM_NOD_plus_2.trimP.fastq.gz
+Approx 85% complete for 0_mM_NOD_plus_2.trimP.fastq.gz
+Approx 90% complete for 0_mM_NOD_plus_2.trimP.fastq.gz
+Approx 95% complete for 0_mM_NOD_plus_2.trimP.fastq.gz
+Analysis complete for 0_mM_NOD_plus_2.trimP.fastq.gz

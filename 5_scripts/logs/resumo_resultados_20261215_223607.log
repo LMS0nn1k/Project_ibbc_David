@@ -1,0 +1,10 @@
+2026-12-15 22:36:07 [INFO] ===== START: resumo_resultados.sh =====
+2026-12-15 22:36:07 [INFO] Project: /home/fc59550/Project_ibbc_David | Tag: none
+2026-12-15 22:36:07 [INFO] 0_mM_NOD_plus_ - incomplete
+2026-12-15 22:36:07 [INFO] ===== SUMMARY =====
+2026-12-15 22:36:07 [INFO] Samples: 1 | Complete: 0 | Incomplete: 1 | No assembly: 0
+2026-12-15 22:36:07 [INFO] Table: /home/fc59550/Project_ibbc_David/4_data_analysis/05_summary/summary_samples.tsv
+2026-12-15 22:36:07 [INFO] Assemblies copied to: /home/fc59550/Project_ibbc_David/4_data_analysis/05_summary/assemblies
+2026-12-15 22:36:07 [WARN] Samples without a complete assembly: /home/fc59550/Project_ibbc_David/4_data_analysis/05_summary/samples_to_redo.txt
+2026-12-15 22:36:07 [WARN] Re-run them with:  processar_fastq.sh -s /home/fc59550/Project_ibbc_David/4_data_analysis/05_summary/samples_to_redo.txt -S organelle -f [-T newtag]
+2026-12-15 22:36:07 [INFO] All done. Log: /home/fc59550/Project_ibbc_David/5_scripts/logs/resumo_resultados_20261215_223607.log

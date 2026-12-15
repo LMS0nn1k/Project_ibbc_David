@@ -1,0 +1,6 @@
+2026-12-15 21:40:57 [INFO] ===== START: processar_fastq.sh =====
+2026-12-15 21:40:57 [INFO] Project: /home/fc59550/Project_ibbc_David | Steps: qc_raw,fastp,qc_clean,organelle | Threads: 4 | Force: 0 | Tag: none
+2026-12-15 21:40:57 [INFO] Suffixes: R1=_R1.fastq.gz R2=_R2.fastq.gz
+2026-12-15 21:40:57 [INFO] fastp: quality=20 min_length=50
+2026-12-15 21:40:58 [INFO] GetOrganelle: type=embplant_pt rounds=15 kmers=21,45,65,85,105
+2026-12-15 21:40:58 [ERROR] Program not found in PATH: get_organelle_from_reads.py (activate your conda environment?)

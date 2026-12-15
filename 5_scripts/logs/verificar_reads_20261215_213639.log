@@ -1,0 +1,19 @@
+2026-12-15 21:36:39 [INFO] ===== START: verificar_reads.sh =====
+2026-12-15 21:36:39 [INFO] Project: /home/fc59550/Project_ibbc_David | Count reads: 0
+2026-12-15 21:36:39 [INFO] PART A - Searching: /home/fc59550/BpG/aula_tp3 | Mode: copy
+2026-12-15 21:36:39 [INFO] Selection: exact names='all' prefixes='all'
+2026-12-15 21:36:39 [INFO] Read files found: 2
+2026-12-15 21:36:39 [PLAN] copy: /home/fc59550/BpG/aula_tp3/0_mM_NOD_plus_1.trimP.fastq.gz -> /home/fc59550/Project_ibbc_David/1_raw_data/0_mM_NOD_plus_1.trimP.fastq.gz
+2026-12-15 21:36:39 [PLAN] copy: /home/fc59550/BpG/aula_tp3/0_mM_NOD_plus_2.trimP.fastq.gz -> /home/fc59550/Project_ibbc_David/1_raw_data/0_mM_NOD_plus_2.trimP.fastq.gz
+2026-12-15 21:36:39 [INFO] Files to copy: 2 | Already present: 0
+2026-12-15 21:36:45 [OK  ] copy: 0_mM_NOD_plus_1.trimP.fastq.gz
+2026-12-15 21:36:45 [OK  ] copy: 0_mM_NOD_plus_2.trimP.fastq.gz
+2026-12-15 21:36:45 [INFO] PART A finished: 2 file(s) transferred.
+2026-12-15 21:36:45 [INFO] PART B - Verifying reads in /home/fc59550/Project_ibbc_David/1_raw_data
+2026-12-15 21:36:45 [INFO] Samples found: 1
+2026-12-15 21:36:55 [OK  ] 0_mM_NOD_plus_
+2026-12-15 21:36:55 [INFO] ===== SUMMARY =====
+2026-12-15 21:36:55 [INFO] Samples: 1 | OK: 1 | With problems: 0
+2026-12-15 21:36:55 [INFO] Good samples list:  /home/fc59550/Project_ibbc_David/2_metadata/samples.txt
+2026-12-15 21:36:55 [INFO] Detailed table:     /home/fc59550/Project_ibbc_David/2_metadata/reads_check.tsv
+2026-12-15 21:36:55 [INFO] All samples are fine. Log: /home/fc59550/Project_ibbc_David/5_scripts/logs/verificar_reads_20261215_213639.log

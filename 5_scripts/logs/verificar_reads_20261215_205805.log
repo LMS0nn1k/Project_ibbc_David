@@ -1,0 +1,5 @@
+2026-12-15 20:58:05 [INFO] ===== START: verificar_reads.sh =====
+2026-12-15 20:58:05 [INFO] Project: /home/fc59550/Project_ibbc_David | Count reads: 0
+2026-12-15 20:58:05 [INFO] No source folder given (-d): skipping PART A, verifying 1_raw_data only.
+2026-12-15 20:58:05 [INFO] PART B - Verifying reads in /home/fc59550/Project_ibbc_David/1_raw_data
+2026-12-15 20:58:05 [ERROR] No reads found in /home/fc59550/Project_ibbc_David/1_raw_data with suffixes _R1.fastq.gz / _R2.fastq.gz

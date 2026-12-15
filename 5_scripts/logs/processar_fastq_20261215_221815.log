@@ -1,0 +1,16 @@
+2026-12-15 22:18:15 [INFO] ===== START: processar_fastq.sh =====
+2026-12-15 22:18:15 [INFO] Project: /home/fc59550/Project_ibbc_David | Steps: qc_raw,fastp,qc_clean | Threads: 4 | Force: 0 | Tag: none
+2026-12-15 22:18:15 [INFO] Suffixes: R1=1.trimP.fastq.gz R2=2.trimP.fastq.gz
+2026-12-15 22:18:15 [INFO] fastp: quality=20 min_length=50
+2026-12-15 22:18:15 [INFO] GetOrganelle: type=embplant_pt rounds=15 kmers=21,45,65,85,105
+2026-12-15 22:18:15 [INFO] FastQC v0.13.0
+2026-12-15 22:18:15 [INFO] fastp 1.4.0
+2026-12-15 22:18:15 [INFO] Samples to process: 1
+2026-12-15 22:18:15 [INFO] ----- Sample: 0_mM_NOD_plus_ -----
+2026-12-15 22:18:15 [RUN ] 0_mM_NOD_plus_ - qc_raw started
+2026-12-15 22:18:16 [FAIL] 0_mM_NOD_plus_ - qc_raw failed (see /home/fc59550/Project_ibbc_David/5_scripts/logs/0_mM_NOD_plus__qc_raw.log)
+2026-12-15 22:18:16 [INFO] ===== SUMMARY =====
+2026-12-15 22:18:16 [INFO] Samples: 1 | Steps OK: 0 | Skipped: 0 | Failures: 1
+2026-12-15 22:18:16 [WARN] Failed (sample:step): 0_mM_NOD_plus_:qc_raw
+2026-12-15 22:18:16 [WARN] List of failed samples saved in /home/fc59550/Project_ibbc_David/5_scripts/logs/failed_samples_20261215_221816.txt
+2026-12-15 22:18:16 [WARN] Re-run them with:  script2.sh -s /home/fc59550/Project_ibbc_David/5_scripts/logs/failed_samples_20261215_221816.txt -f

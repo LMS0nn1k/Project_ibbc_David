@@ -1,0 +1,52 @@
+Detecting adapter sequence for read1...
+No adapter detected for read1
+
+Detecting adapter sequence for read2...
+No adapter detected for read2
+
+Read1 before filtering:
+total reads: 2467887
+total bases: 255307819
+Q20 bases: 247503214(96.9431%)
+Q30 bases: 238279168(93.3301%)
+Q40 bases: 0(0%)
+
+Read2 before filtering:
+total reads: 2467887
+total bases: 253733412
+Q20 bases: 242533903(95.5861%)
+Q30 bases: 230531360(90.8557%)
+Q40 bases: 0(0%)
+
+Read1 after filtering:
+total reads: 2423852
+total bases: 247203014
+Q20 bases: 240406048(97.2505%)
+Q30 bases: 232048076(93.8694%)
+Q40 bases: 0(0%)
+
+Read2 after filtering:
+total reads: 2423852
+total bases: 246228133
+Q20 bases: 236566610(96.0762%)
+Q30 bases: 225594083(91.6199%)
+Q40 bases: 0(0%)
+
+Filtering result:
+reads passed filter: 4847704
+reads failed due to low quality: 69076
+reads failed due to too many N: 0
+reads failed due to too short: 18994
+reads failed due to adapter dimer: 0
+reads with adapter trimmed: 901122
+bases trimmed due to adapters: 8167530
+
+Duplication rate: 3.10626%
+
+Insert size peak (evaluated by paired-end reads): 104
+
+JSON report: /home/fc59550/Project_ibbc_David/4_data_analysis/02_fastp/0_mM_NOD_plus__fastp.json
+HTML report: /home/fc59550/Project_ibbc_David/4_data_analysis/02_fastp/0_mM_NOD_plus__fastp.html
+
+fastp -i /home/fc59550/Project_ibbc_David/1_raw_data/0_mM_NOD_plus_1.trimP.fastq.gz -I /home/fc59550/Project_ibbc_David/1_raw_data/0_mM_NOD_plus_2.trimP.fastq.gz -o /home/fc59550/Project_ibbc_David/4_data_analysis/02_fastp/0_mM_NOD_plus__clean_R1.fastq.gz -O /home/fc59550/Project_ibbc_David/4_data_analysis/02_fastp/0_mM_NOD_plus__clean_R2.fastq.gz --detect_adapter_for_pe --qualified_quality_phred 20 --length_required 50 --thread 4 --html /home/fc59550/Project_ibbc_David/4_data_analysis/02_fastp/0_mM_NOD_plus__fastp.html --json /home/fc59550/Project_ibbc_David/4_data_analysis/02_fastp/0_mM_NOD_plus__fastp.json 
+fastp v1.4.0, time used: 67 seconds
